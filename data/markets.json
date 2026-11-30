@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:19:15.450Z",
+  "updatedAt": "2026-11-30T15:54:29.092Z",
   "source": "polymarket",
   "errors": [
     {
@@ -57,23 +57,23 @@
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
       "probability": 17.1,
-      "volume": 16296024,
-      "volume24hr": 2528,
-      "liquidity": 410575,
+      "volume": 16296384,
+      "volume24hr": 2448,
+      "liquidity": 403202,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": 0.029,
+      "oneWeekPriceChange": 0.031,
       "isMultiOutcome": true,
       "outcomeCount": 17,
       "outcomes": [
         {
           "id": "559661",
           "label": "Jon Ossoff",
-          "probability": 24.5,
+          "probability": 24.3,
           "tracked": false
         },
         {
@@ -101,7 +101,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-11-30T04:19:15.732Z"
+      "fetchedAt": "2026-11-30T15:54:29.431Z"
     },
     {
       "id": "event:202857",
@@ -110,11 +110,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 21.3,
+      "probability": 21.7,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 75768252,
-      "volume24hr": 130567,
-      "liquidity": 7207921,
+      "volume": 75892065,
+      "volume24hr": 186875,
+      "liquidity": 7255713,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -128,7 +128,7 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 21.3,
+          "probability": 21.7,
           "tracked": false
         },
         {
@@ -146,13 +146,13 @@
         {
           "id": "1357376",
           "label": "Chicago Bears",
-          "probability": 8.8,
+          "probability": 8.9,
           "tracked": false
         },
         {
           "id": "1357386",
           "label": "Kansas City Chiefs",
-          "probability": 8.8,
+          "probability": 8.3,
           "tracked": false
         },
         {
@@ -162,7 +162,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-11-30T04:19:15.631Z"
+      "fetchedAt": "2026-11-30T15:54:29.216Z"
     },
     {
       "id": "2155356",
@@ -173,16 +173,16 @@
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
       "probability": 0.2,
-      "volume": 24257,
-      "volume24hr": 2421,
-      "liquidity": 26296,
+      "volume": 24271,
+      "volume24hr": 2191,
+      "liquidity": 23591,
       "closed": false,
       "active": true,
       "endDate": "2027-01-05T00:00:00Z",
       "slug": "nfl-team-to-make-postseason",
       "eventId": "448179",
       "url": "https://polymarket.com/event/nfl-team-to-make-postseason",
-      "oneWeekPriceChange": -0.018,
+      "oneWeekPriceChange": -0.009,
       "isMultiOutcome": true,
       "outcomeCount": 28,
       "outcomes": [
@@ -201,7 +201,7 @@
         {
           "id": "2155354",
           "label": "Kansas City Chiefs",
-          "probability": 98.4,
+          "probability": 98.3,
           "tracked": false
         },
         {
@@ -213,11 +213,11 @@
         {
           "id": "2155353",
           "label": "Jacksonville Jaguars",
-          "probability": 97.9,
+          "probability": 97.7,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-11-30T04:19:15.732Z"
+      "fetchedAt": "2026-11-30T15:54:29.431Z"
     },
     {
       "id": "event:478277",
@@ -228,9 +228,9 @@
       "addedDate": "2026-08-29",
       "probability": 23.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 43726424,
-      "volume24hr": 496180,
-      "liquidity": 9922959,
+      "volume": 44135216,
+      "volume24hr": 790451,
+      "liquidity": 10409249,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -239,7 +239,7 @@
       "url": "https://polymarket.com/event/nba-2027-champion",
       "oneWeekPriceChange": null,
       "isMultiOutcome": true,
-      "outcomeCount": 18,
+      "outcomeCount": 16,
       "outcomes": [
         {
           "id": "2243324",
@@ -266,19 +266,19 @@
           "tracked": false
         },
         {
-          "id": "2243306",
-          "label": "New York Knicks",
-          "probability": 8.5,
-          "tracked": false
-        },
-        {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
           "probability": 8.3,
           "tracked": false
+        },
+        {
+          "id": "2243306",
+          "label": "New York Knicks",
+          "probability": 7.5,
+          "tracked": false
         }
       ],
-      "fetchedAt": "2026-11-30T04:19:15.636Z"
+      "fetchedAt": "2026-11-30T15:54:29.218Z"
     },
     {
       "id": "event:315364",
@@ -287,11 +287,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 50.7,
+      "probability": 49.5,
       "leaderLabel": "Joe Burrow",
-      "volume": 1672679,
-      "volume24hr": 9879,
-      "liquidity": 537786,
+      "volume": 1672902,
+      "volume24hr": 6065,
+      "liquidity": 606760,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -300,18 +300,18 @@
       "url": "https://polymarket.com/event/pro-football-2026-mvp-winner",
       "oneWeekPriceChange": null,
       "isMultiOutcome": true,
-      "outcomeCount": 10,
+      "outcomeCount": 9,
       "outcomes": [
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 50.7,
+          "probability": 49.5,
           "tracked": false
         },
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 20.7,
+          "probability": 21.7,
           "tracked": false
         },
         {
@@ -327,19 +327,19 @@
           "tracked": false
         },
         {
-          "id": "1747724",
-          "label": "Patrick Mahomes",
-          "probability": 3.2,
+          "id": "1747737",
+          "label": "Trevor Lawrence",
+          "probability": 3.1,
           "tracked": false
         },
         {
-          "id": "1747737",
-          "label": "Trevor Lawrence",
-          "probability": 3.2,
+          "id": "1747724",
+          "label": "Patrick Mahomes",
+          "probability": 2.4,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-11-30T04:19:15.635Z"
+      "fetchedAt": "2026-11-30T15:54:29.318Z"
     }
   ]
 }
