@@ -1,9 +1,16 @@
 {
-  "updatedAt": "2026-12-03T03:09:53.997Z",
+  "updatedAt": "2026-12-04T04:34:29.468Z",
   "byMarket": {
     "559653": [],
     "2155356": [],
-    "event:202857": [],
+    "event:202857": [
+      {
+        "title": "AP picks the greatest power conference football championships in history - AP News",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmxtdWZpaUl6U2JNbDlWOW10blhadzI0M29oQ0loNWp4WUE4azNrcTBqUlRrUzdnTm9jTnBoczJnTmQxRWlyaUptZnhxRGVveS1LbkFBNWVVaWh0QW15RFQ1RFd1cVhOMlM5WEUtYV96TjNBendfaFFHWElPbnVTQnNucjU0VXBydlBZVWFqWlYzdjQ1cVN2S1ViVmRqbkE?oc=5",
+        "outlet": "AP (Google News)",
+        "publishedAt": "2026-12-02T23:04:00.000Z"
+      }
+    ],
     "event:478277": [],
     "event:315364": []
   }
