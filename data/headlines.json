@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-09T06:51:40.179Z",
+  "updatedAt": "2026-12-09T22:15:04.209Z",
   "byMarket": {
-    "559653": [],
+    "559653": [
+      {
+        "title": "Here's what to know about New York Rep. Alexandria Ocasio-Cortez and her big announcement - AP News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc3ZraEMtWllkaUxHaXN1c3d6bTVsOHRfUndGQ3ZOaTFXVHBRVHppYS1wSXRLWjA1elNzOFY3dzlvN1ZMeGhiODQtMTdiaTZPLXd3bS1qQzNNOEZmcXNTdVVBc3VpYnpvekMyY2x6Z1V5UTJxQUUxSGc1R2hYMTljZFQ5eWF3ajBMMXVwNUZtNjdXeGZwMUtDbERKX3hod05MQ0JPSUFfU1RLdw?oc=5",
+        "outlet": "AP (Google News)",
+        "publishedAt": "2026-12-08T18:26:00.000Z"
+      }
+    ],
     "event:202857": [],
     "event:478277": [],
     "event:315364": []
