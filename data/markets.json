@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:50:47.206Z",
+  "updatedAt": "2026-12-11T20:39:57.923Z",
   "source": "polymarket",
   "errors": [
     {
@@ -60,30 +60,30 @@
       "addedDate": "2026-08-30",
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
-      "probability": 0.7,
-      "volume": 17477786,
-      "volume24hr": 109721,
-      "liquidity": 434411,
+      "probability": 0.6,
+      "volume": 17504874,
+      "volume24hr": 30815,
+      "liquidity": 439494,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": -0.165,
+      "oneWeekPriceChange": -0.1645,
       "isMultiOutcome": true,
-      "outcomeCount": 15,
+      "outcomeCount": 17,
       "outcomes": [
         {
           "id": "559661",
           "label": "Jon Ossoff",
-          "probability": 22.4,
+          "probability": 22.1,
           "tracked": false
         },
         {
           "id": "559652",
           "label": "Gavin Newsom",
-          "probability": 11.3,
+          "probability": 12.7,
           "tracked": false
         },
         {
@@ -95,17 +95,17 @@
         {
           "id": "559658",
           "label": "Kamala Harris",
-          "probability": 5.9,
+          "probability": 6,
           "tracked": false
         },
         {
           "id": "559664",
           "label": "Raphael Warnock",
-          "probability": 5.9,
+          "probability": 5.8,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-11T03:50:47.620Z"
+      "fetchedAt": "2026-12-11T20:39:58.267Z"
     },
     {
       "id": "event:202857",
@@ -114,11 +114,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 23.9,
+      "probability": 24.1,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 77043546,
-      "volume24hr": 129671,
-      "liquidity": 5457473,
+      "volume": 77077770,
+      "volume24hr": 123824,
+      "liquidity": 5298431,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -132,7 +132,7 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 23.9,
+          "probability": 24.1,
           "tracked": false
         },
         {
@@ -150,23 +150,23 @@
         {
           "id": "1357386",
           "label": "Kansas City Chiefs",
-          "probability": 10.6,
+          "probability": 10.9,
           "tracked": false
         },
         {
           "id": "1357385",
           "label": "Jacksonville Jaguars",
-          "probability": 7.2,
+          "probability": 7.3,
           "tracked": false
         },
         {
-          "id": "1357380",
-          "label": "Denver Broncos",
-          "probability": 4.8,
+          "id": "1357391",
+          "label": "Minnesota Vikings",
+          "probability": 5.1,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-11T03:50:47.301Z"
+      "fetchedAt": "2026-12-11T20:39:58.102Z"
     },
     {
       "id": "event:478277",
@@ -175,11 +175,11 @@
       "question": "NBA: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 27,
+      "probability": 27.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 47569146,
-      "volume24hr": 203184,
-      "liquidity": 10616874,
+      "volume": 48023336,
+      "volume24hr": 573221,
+      "liquidity": 10348485,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -193,7 +193,7 @@
         {
           "id": "2243324",
           "label": "San Antonio Spurs",
-          "probability": 27,
+          "probability": 27.5,
           "tracked": false
         },
         {
@@ -203,21 +203,21 @@
           "tracked": false
         },
         {
+          "id": "2243308",
+          "label": "Philadelphia 76ers",
+          "probability": 9.4,
+          "tracked": false
+        },
+        {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
           "probability": 9.2,
           "tracked": false
         },
         {
-          "id": "2243308",
-          "label": "Philadelphia 76ers",
-          "probability": 9.1,
-          "tracked": false
-        },
-        {
           "id": "2243314",
           "label": "Houston Rockets",
-          "probability": 7.7,
+          "probability": 7.6,
           "tracked": false
         },
         {
@@ -227,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-11T03:50:47.303Z"
+      "fetchedAt": "2026-12-11T20:39:58.104Z"
     },
     {
       "id": "event:315364",
@@ -236,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 58.3,
+      "probability": 62.5,
       "leaderLabel": "Brock Purdy",
-      "volume": 1817318,
-      "volume24hr": 15438,
-      "liquidity": 638796,
+      "volume": 1819378,
+      "volume24hr": 4092,
+      "liquidity": 685871,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -254,19 +254,19 @@
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 58.3,
+          "probability": 62.5,
           "tracked": false
         },
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 16.8,
+          "probability": 17.1,
           "tracked": false
         },
         {
           "id": "1747724",
           "label": "Patrick Mahomes",
-          "probability": 5.2,
+          "probability": 6.2,
           "tracked": false
         },
         {
@@ -278,7 +278,7 @@
         {
           "id": "1747723",
           "label": "Jahmyr Gibbs",
-          "probability": 3.1,
+          "probability": 2.9,
           "tracked": false
         },
         {
@@ -288,7 +288,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-11T03:50:47.448Z"
+      "fetchedAt": "2026-12-11T20:39:58.107Z"
     }
   ]
 }
