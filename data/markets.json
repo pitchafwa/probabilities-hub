@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:45:53.350Z",
+  "updatedAt": "2026-12-13T02:40:26.939Z",
   "source": "polymarket",
   "errors": [
     {
@@ -60,52 +60,52 @@
       "addedDate": "2026-08-30",
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
-      "probability": 0.6,
-      "volume": 17521959,
-      "volume24hr": 21254,
-      "liquidity": 422808,
+      "probability": 0.7,
+      "volume": 17526189,
+      "volume24hr": 18190,
+      "liquidity": 421592,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": -0.1645,
+      "oneWeekPriceChange": -0.165,
       "isMultiOutcome": true,
       "outcomeCount": 17,
       "outcomes": [
         {
           "id": "559661",
           "label": "Jon Ossoff",
-          "probability": 22.5,
+          "probability": 22.7,
           "tracked": false
         },
         {
           "id": "559652",
           "label": "Gavin Newsom",
-          "probability": 12.8,
+          "probability": 12.4,
           "tracked": false
         },
         {
           "id": "559654",
           "label": "Pete Buttigieg",
-          "probability": 9.1,
+          "probability": 9.2,
           "tracked": false
         },
         {
           "id": "559658",
           "label": "Kamala Harris",
-          "probability": 6.1,
+          "probability": 6.8,
           "tracked": false
         },
         {
           "id": "559664",
           "label": "Raphael Warnock",
-          "probability": 5.8,
+          "probability": 5.9,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-12T10:45:53.691Z"
+      "fetchedAt": "2026-12-13T02:40:27.222Z"
     },
     {
       "id": "event:202857",
@@ -114,11 +114,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 25.1,
+      "probability": 24.5,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 77099475,
-      "volume24hr": 37160,
-      "liquidity": 5473647,
+      "volume": 77134272,
+      "volume24hr": 46289,
+      "liquidity": 5365324,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -132,7 +132,7 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 25.1,
+          "probability": 24.5,
           "tracked": false
         },
         {
@@ -160,13 +160,13 @@
           "tracked": false
         },
         {
-          "id": "1357380",
-          "label": "Denver Broncos",
-          "probability": 4.8,
+          "id": "1357391",
+          "label": "Minnesota Vikings",
+          "probability": 5,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-12T10:45:53.546Z"
+      "fetchedAt": "2026-12-13T02:40:27.112Z"
     },
     {
       "id": "event:478277",
@@ -175,11 +175,11 @@
       "question": "NBA: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 26.5,
+      "probability": 25.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 48157175,
-      "volume24hr": 247766,
-      "liquidity": 10354947,
+      "volume": 48223232,
+      "volume24hr": 171291,
+      "liquidity": 10425862,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -193,7 +193,19 @@
         {
           "id": "2243324",
           "label": "San Antonio Spurs",
-          "probability": 26.5,
+          "probability": 25.5,
+          "tracked": false
+        },
+        {
+          "id": "2243297",
+          "label": "Boston Celtics",
+          "probability": 9.5,
+          "tracked": false
+        },
+        {
+          "id": "2243308",
+          "label": "Philadelphia 76ers",
+          "probability": 9.5,
           "tracked": false
         },
         {
@@ -203,21 +215,9 @@
           "tracked": false
         },
         {
-          "id": "2243308",
-          "label": "Philadelphia 76ers",
-          "probability": 9.3,
-          "tracked": false
-        },
-        {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
           "probability": 9.2,
-          "tracked": false
-        },
-        {
-          "id": "2243297",
-          "label": "Boston Celtics",
-          "probability": 8.5,
           "tracked": false
         },
         {
@@ -227,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-12T10:45:53.550Z"
+      "fetchedAt": "2026-12-13T02:40:27.117Z"
     },
     {
       "id": "event:315364",
@@ -236,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 62,
+      "probability": 61.5,
       "leaderLabel": "Brock Purdy",
-      "volume": 1826491,
-      "volume24hr": 8155,
-      "liquidity": 652066,
+      "volume": 1826656,
+      "volume24hr": 3586,
+      "liquidity": 515082,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -254,19 +254,25 @@
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 62,
+          "probability": 61.5,
           "tracked": false
         },
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 19.7,
+          "probability": 19.8,
           "tracked": false
         },
         {
           "id": "1747724",
           "label": "Patrick Mahomes",
-          "probability": 6,
+          "probability": 5.9,
+          "tracked": false
+        },
+        {
+          "id": "1747723",
+          "label": "Jahmyr Gibbs",
+          "probability": 4.2,
           "tracked": false
         },
         {
@@ -276,19 +282,13 @@
           "tracked": false
         },
         {
-          "id": "1747723",
-          "label": "Jahmyr Gibbs",
-          "probability": 2.8,
-          "tracked": false
-        },
-        {
           "id": "1747730",
           "label": "Caleb Williams",
-          "probability": 2.4,
+          "probability": 2.6,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-12T10:45:53.548Z"
+      "fetchedAt": "2026-12-13T02:40:27.115Z"
     }
   ]
 }
