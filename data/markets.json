@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:57:22.269Z",
+  "updatedAt": "2026-12-17T01:44:58.602Z",
   "source": "polymarket",
   "errors": [
     {
@@ -60,19 +60,19 @@
       "addedDate": "2026-08-30",
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
-      "probability": 1.1,
-      "volume": 17571687,
-      "volume24hr": 26553,
-      "liquidity": 405264,
+      "probability": 0.7,
+      "volume": 17574542,
+      "volume24hr": 8720,
+      "liquidity": 439117,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": -0.0035,
+      "oneWeekPriceChange": -0.0025,
       "isMultiOutcome": true,
-      "outcomeCount": 19,
+      "outcomeCount": 17,
       "outcomes": [
         {
           "id": "559661",
@@ -101,18 +101,11 @@
         {
           "id": "559655",
           "label": "Josh Shapiro",
-          "probability": 5.6,
+          "probability": 5.5,
           "tracked": false
-        },
-        {
-          "id": "559653",
-          "label": "Alexandria Ocasio-Cortez",
-          "probability": 1.1,
-          "outside": true,
-          "tracked": true
         }
       ],
-      "fetchedAt": "2026-12-16T20:57:22.557Z"
+      "fetchedAt": "2026-12-17T01:44:59.277Z"
     },
     {
       "id": "event:202857",
@@ -121,11 +114,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 27.1,
+      "probability": 27.9,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 77464915,
-      "volume24hr": 80456,
-      "liquidity": 5129953,
+      "volume": 77565630,
+      "volume24hr": 143174,
+      "liquidity": 5234091,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -134,12 +127,12 @@
       "url": "https://polymarket.com/event/pro-football-2027-champion-20260729185915366",
       "oneWeekPriceChange": null,
       "isMultiOutcome": true,
-      "outcomeCount": 15,
+      "outcomeCount": 14,
       "outcomes": [
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 27.1,
+          "probability": 27.9,
           "tracked": false
         },
         {
@@ -167,13 +160,13 @@
           "tracked": false
         },
         {
-          "id": "1357377",
-          "label": "Cincinnati Bengals",
-          "probability": 5.5,
+          "id": "1357399",
+          "label": "Seattle Seahawks",
+          "probability": 6.1,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-16T20:57:22.348Z"
+      "fetchedAt": "2026-12-17T01:44:58.756Z"
     },
     {
       "id": "event:478277",
@@ -184,9 +177,9 @@
       "addedDate": "2026-08-29",
       "probability": 25.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 49656895,
-      "volume24hr": 78233,
-      "liquidity": 10884472,
+      "volume": 49680710,
+      "volume24hr": 93358,
+      "liquidity": 10833424,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -218,7 +211,7 @@
         {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
-          "probability": 8.5,
+          "probability": 8.3,
           "tracked": false
         },
         {
@@ -234,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-16T20:57:22.346Z"
+      "fetchedAt": "2026-12-17T01:44:58.759Z"
     },
     {
       "id": "event:315364",
@@ -243,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 73.9,
+      "probability": 74.3,
       "leaderLabel": "Brock Purdy",
-      "volume": 1873782,
-      "volume24hr": 4998,
-      "liquidity": 373623,
+      "volume": 1874125,
+      "volume24hr": 4992,
+      "liquidity": 433272,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -256,30 +249,30 @@
       "url": "https://polymarket.com/event/pro-football-2026-mvp-winner",
       "oneWeekPriceChange": null,
       "isMultiOutcome": true,
-      "outcomeCount": 6,
+      "outcomeCount": 5,
       "outcomes": [
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 73.9,
+          "probability": 74.3,
           "tracked": false
         },
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 10.1,
+          "probability": 11.3,
           "tracked": false
         },
         {
           "id": "1747716",
           "label": "Josh Allen",
-          "probability": 5.9,
+          "probability": 6.1,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 5.3,
+          "probability": 5.8,
           "tracked": false
         },
         {
@@ -287,15 +280,9 @@
           "label": "Caleb Williams",
           "probability": 1.5,
           "tracked": false
-        },
-        {
-          "id": "1747723",
-          "label": "Jahmyr Gibbs",
-          "probability": 1,
-          "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-16T20:57:22.452Z"
+      "fetchedAt": "2026-12-17T01:44:58.760Z"
     }
   ]
 }
