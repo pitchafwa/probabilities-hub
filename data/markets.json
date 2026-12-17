@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:13:13.715Z",
+  "updatedAt": "2026-12-17T19:48:20.570Z",
   "source": "polymarket",
   "errors": [
     {
@@ -62,8 +62,8 @@
       "outcomeLabel": "Yes",
       "probability": 0.8,
       "volume": 17579525,
-      "volume24hr": 8544,
-      "liquidity": 419627,
+      "volume24hr": 7838,
+      "liquidity": 417433,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
@@ -83,7 +83,7 @@
         {
           "id": "559652",
           "label": "Gavin Newsom",
-          "probability": 13,
+          "probability": 12.9,
           "tracked": false
         },
         {
@@ -93,19 +93,19 @@
           "tracked": false
         },
         {
-          "id": "559658",
-          "label": "Kamala Harris",
-          "probability": 6.9,
-          "tracked": false
-        },
-        {
           "id": "559655",
           "label": "Josh Shapiro",
           "probability": 5.5,
           "tracked": false
+        },
+        {
+          "id": "559664",
+          "label": "Raphael Warnock",
+          "probability": 5.1,
+          "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-17T15:13:14.123Z"
+      "fetchedAt": "2026-12-17T19:48:20.986Z"
     },
     {
       "id": "event:202857",
@@ -114,11 +114,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 28.2,
+      "probability": 29.7,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 77589912,
-      "volume24hr": 154872,
-      "liquidity": 4932220,
+      "volume": 77633974,
+      "volume24hr": 169955,
+      "liquidity": 5142822,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -132,7 +132,7 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 28.2,
+          "probability": 29.7,
           "tracked": false
         },
         {
@@ -166,7 +166,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-17T15:13:13.972Z"
+      "fetchedAt": "2026-12-17T19:48:20.764Z"
     },
     {
       "id": "event:478277",
@@ -177,9 +177,9 @@
       "addedDate": "2026-08-29",
       "probability": 25.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 49825053,
-      "volume24hr": 207092,
-      "liquidity": 11115827,
+      "volume": 49864906,
+      "volume24hr": 208772,
+      "liquidity": 11086543,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -227,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-17T15:13:13.982Z"
+      "fetchedAt": "2026-12-17T19:48:20.767Z"
     },
     {
       "id": "event:315364",
@@ -236,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 73.9,
+      "probability": 74.3,
       "leaderLabel": "Brock Purdy",
-      "volume": 1887426,
-      "volume24hr": 14904,
-      "liquidity": 372299,
+      "volume": 1887951,
+      "volume24hr": 15240,
+      "liquidity": 532124,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -249,46 +249,40 @@
       "url": "https://polymarket.com/event/pro-football-2026-mvp-winner",
       "oneWeekPriceChange": null,
       "isMultiOutcome": true,
-      "outcomeCount": 6,
+      "outcomeCount": 5,
       "outcomes": [
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 73.9,
+          "probability": 74.3,
           "tracked": false
         },
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 11,
+          "probability": 11.1,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 6.2,
+          "probability": 7.6,
           "tracked": false
         },
         {
           "id": "1747716",
           "label": "Josh Allen",
-          "probability": 6.1,
+          "probability": 5.8,
           "tracked": false
         },
         {
           "id": "1747730",
           "label": "Caleb Williams",
-          "probability": 1.9,
-          "tracked": false
-        },
-        {
-          "id": "1747724",
-          "label": "Patrick Mahomes",
-          "probability": 1,
+          "probability": 1.8,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-17T15:13:13.978Z"
+      "fetchedAt": "2026-12-17T19:48:20.871Z"
     }
   ]
 }
