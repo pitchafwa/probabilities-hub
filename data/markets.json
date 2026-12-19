@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:49:02.810Z",
+  "updatedAt": "2026-12-19T10:35:12.604Z",
   "source": "polymarket",
   "errors": [
     {
@@ -61,16 +61,16 @@
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
       "probability": 0.8,
-      "volume": 17584662,
-      "volume24hr": 3860,
-      "liquidity": 428822,
+      "volume": 17590253,
+      "volume24hr": 9451,
+      "liquidity": 427032,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": 0.0025,
+      "oneWeekPriceChange": 0.002,
       "isMultiOutcome": true,
       "outcomeCount": 17,
       "outcomes": [
@@ -83,7 +83,7 @@
         {
           "id": "559652",
           "label": "Gavin Newsom",
-          "probability": 12.8,
+          "probability": 13.2,
           "tracked": false
         },
         {
@@ -105,7 +105,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-19T04:49:03.112Z"
+      "fetchedAt": "2026-12-19T10:35:12.836Z"
     },
     {
       "id": "event:202857",
@@ -116,9 +116,9 @@
       "addedDate": "2026-08-29",
       "probability": 29.7,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 77846068,
-      "volume24hr": 163725,
-      "liquidity": 5194090,
+      "volume": 77855682,
+      "volume24hr": 130225,
+      "liquidity": 5211254,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -144,7 +144,7 @@
         {
           "id": "1357376",
           "label": "Chicago Bears",
-          "probability": 9.5,
+          "probability": 9.4,
           "tracked": false
         },
         {
@@ -162,11 +162,11 @@
         {
           "id": "1357399",
           "label": "Seattle Seahawks",
-          "probability": 6,
+          "probability": 5.3,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-19T04:49:03.009Z"
+      "fetchedAt": "2026-12-19T10:35:12.733Z"
     },
     {
       "id": "event:478277",
@@ -177,9 +177,9 @@
       "addedDate": "2026-08-29",
       "probability": 25.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 50298423,
-      "volume24hr": 391228,
-      "liquidity": 10956287,
+      "volume": 50327649,
+      "volume24hr": 379256,
+      "liquidity": 10962311,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -211,13 +211,13 @@
         {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
-          "probability": 8.3,
+          "probability": 8.2,
           "tracked": false
         },
         {
           "id": "2243308",
           "label": "Philadelphia 76ers",
-          "probability": 7.9,
+          "probability": 8,
           "tracked": false
         },
         {
@@ -227,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-19T04:49:03.012Z"
+      "fetchedAt": "2026-12-19T10:35:12.735Z"
     },
     {
       "id": "event:315364",
@@ -236,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 80.7,
+      "probability": 80.2,
       "leaderLabel": "Brock Purdy",
-      "volume": 1903120,
-      "volume24hr": 9054,
-      "liquidity": 521066,
+      "volume": 1903621,
+      "volume24hr": 8472,
+      "liquidity": 537287,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -254,19 +254,19 @@
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 80.7,
+          "probability": 80.2,
           "tracked": false
         },
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 9.4,
+          "probability": 8.5,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 4.4,
+          "probability": 5.1,
           "tracked": false
         },
         {
@@ -282,7 +282,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-19T04:49:03.013Z"
+      "fetchedAt": "2026-12-19T10:35:12.737Z"
     }
   ]
 }
