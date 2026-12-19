@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:18:32.956Z",
+  "updatedAt": "2026-12-19T22:23:51.536Z",
   "source": "polymarket",
   "errors": [
     {
@@ -60,17 +60,17 @@
       "addedDate": "2026-08-30",
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
-      "probability": 0.9,
-      "volume": 17594231,
-      "volume24hr": 12863,
-      "liquidity": 425995,
+      "probability": 0.8,
+      "volume": 17598317,
+      "volume24hr": 16098,
+      "liquidity": 410312,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": 0.002,
+      "oneWeekPriceChange": 0.0015,
       "isMultiOutcome": true,
       "outcomeCount": 16,
       "outcomes": [
@@ -83,7 +83,7 @@
         {
           "id": "559652",
           "label": "Gavin Newsom",
-          "probability": 13.2,
+          "probability": 13.5,
           "tracked": false
         },
         {
@@ -95,17 +95,17 @@
         {
           "id": "559655",
           "label": "Josh Shapiro",
-          "probability": 5.9,
+          "probability": 5.7,
           "tracked": false
         },
         {
           "id": "559658",
           "label": "Kamala Harris",
-          "probability": 4.9,
+          "probability": 4.8,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-19T19:18:33.217Z"
+      "fetchedAt": "2026-12-19T22:23:51.858Z"
     },
     {
       "id": "event:202857",
@@ -116,9 +116,9 @@
       "addedDate": "2026-08-29",
       "probability": 29.7,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 77879036,
-      "volume24hr": 84376,
-      "liquidity": 5232285,
+      "volume": 77893551,
+      "volume24hr": 55512,
+      "liquidity": 5017323,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -162,11 +162,11 @@
         {
           "id": "1357399",
           "label": "Seattle Seahawks",
-          "probability": 5.3,
+          "probability": 5.8,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-19T19:18:33.108Z"
+      "fetchedAt": "2026-12-19T22:23:51.691Z"
     },
     {
       "id": "event:478277",
@@ -177,9 +177,9 @@
       "addedDate": "2026-08-29",
       "probability": 25.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 50412850,
-      "volume24hr": 379372,
-      "liquidity": 10911078,
+      "volume": 50413680,
+      "volume24hr": 380176,
+      "liquidity": 11058600,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -223,11 +223,11 @@
         {
           "id": "2243314",
           "label": "Houston Rockets",
-          "probability": 6.6,
+          "probability": 6.7,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-19T19:18:33.111Z"
+      "fetchedAt": "2026-12-19T22:23:51.693Z"
     },
     {
       "id": "event:315364",
@@ -236,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 80,
+      "probability": 80.1,
       "leaderLabel": "Brock Purdy",
-      "volume": 1904494,
-      "volume24hr": 8290,
-      "liquidity": 482740,
+      "volume": 1904544,
+      "volume24hr": 8063,
+      "liquidity": 470171,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -254,25 +254,25 @@
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 80,
+          "probability": 80.1,
           "tracked": false
         },
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 8.8,
+          "probability": 8.7,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 5.4,
+          "probability": 6.6,
           "tracked": false
         },
         {
           "id": "1747716",
           "label": "Josh Allen",
-          "probability": 4,
+          "probability": 3.8,
           "tracked": false
         },
         {
@@ -282,7 +282,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-19T19:18:33.114Z"
+      "fetchedAt": "2026-12-19T22:23:51.698Z"
     }
   ]
 }
