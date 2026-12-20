@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:33:36.351Z",
+  "updatedAt": "2026-12-20T17:56:22.726Z",
   "source": "polymarket",
   "errors": [
     {
@@ -61,9 +61,9 @@
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
       "probability": 0.9,
-      "volume": 17602500,
-      "volume24hr": 12247,
-      "liquidity": 424318,
+      "volume": 17602505,
+      "volume24hr": 8280,
+      "liquidity": 409969,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
@@ -72,7 +72,7 @@
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
       "oneWeekPriceChange": 0.003,
       "isMultiOutcome": true,
-      "outcomeCount": 18,
+      "outcomeCount": 17,
       "outcomes": [
         {
           "id": "559661",
@@ -101,11 +101,11 @@
         {
           "id": "559658",
           "label": "Kamala Harris",
-          "probability": 4.8,
+          "probability": 4.9,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-20T13:33:36.623Z"
+      "fetchedAt": "2026-12-20T17:56:23.050Z"
     },
     {
       "id": "event:202857",
@@ -116,9 +116,9 @@
       "addedDate": "2026-08-29",
       "probability": 30.6,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 77988289,
-      "volume24hr": 132220,
-      "liquidity": 4451838,
+      "volume": 77993357,
+      "volume24hr": 114713,
+      "liquidity": 4424866,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -150,7 +150,7 @@
         {
           "id": "1357376",
           "label": "Chicago Bears",
-          "probability": 8.9,
+          "probability": 9,
           "tracked": false
         },
         {
@@ -166,7 +166,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-20T13:33:36.515Z"
+      "fetchedAt": "2026-12-20T17:56:22.932Z"
     },
     {
       "id": "event:478277",
@@ -177,9 +177,9 @@
       "addedDate": "2026-08-29",
       "probability": 25.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 50847729,
-      "volume24hr": 503267,
-      "liquidity": 11199097,
+      "volume": 50857801,
+      "volume24hr": 446045,
+      "liquidity": 11103289,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -205,7 +205,7 @@
         {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
-          "probability": 9.5,
+          "probability": 9,
           "tracked": false
         },
         {
@@ -227,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-20T13:33:36.521Z"
+      "fetchedAt": "2026-12-20T17:56:22.940Z"
     },
     {
       "id": "event:315364",
@@ -238,9 +238,9 @@
       "addedDate": "2026-08-29",
       "probability": 79.5,
       "leaderLabel": "Brock Purdy",
-      "volume": 1905407,
-      "volume24hr": 1711,
-      "liquidity": 411762,
+      "volume": 1905736,
+      "volume24hr": 1242,
+      "liquidity": 392840,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -249,7 +249,7 @@
       "url": "https://polymarket.com/event/pro-football-2026-mvp-winner",
       "oneWeekPriceChange": null,
       "isMultiOutcome": true,
-      "outcomeCount": 5,
+      "outcomeCount": 4,
       "outcomes": [
         {
           "id": "1747735",
@@ -260,29 +260,23 @@
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 9.4,
+          "probability": 9,
           "tracked": false
         },
         {
           "id": "1747716",
           "label": "Josh Allen",
-          "probability": 5.8,
+          "probability": 6.6,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 4.6,
-          "tracked": false
-        },
-        {
-          "id": "1747730",
-          "label": "Caleb Williams",
-          "probability": 1.3,
+          "probability": 4.1,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-20T13:33:36.519Z"
+      "fetchedAt": "2026-12-20T17:56:22.937Z"
     }
   ]
 }
