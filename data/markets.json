@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:44:07.651Z",
+  "updatedAt": "2026-12-21T07:03:01.644Z",
   "source": "polymarket",
   "errors": [
     {
@@ -60,17 +60,17 @@
       "addedDate": "2026-08-30",
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
-      "probability": 0.8,
-      "volume": 17604480,
-      "volume24hr": 5288,
-      "liquidity": 419763,
+      "probability": 0.9,
+      "volume": 17606263,
+      "volume24hr": 5225,
+      "liquidity": 421466,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": 0.002,
+      "oneWeekPriceChange": 0.0025,
       "isMultiOutcome": true,
       "outcomeCount": 17,
       "outcomes": [
@@ -101,11 +101,11 @@
         {
           "id": "559658",
           "label": "Kamala Harris",
-          "probability": 4.8,
+          "probability": 4.9,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-21T00:44:08.120Z"
+      "fetchedAt": "2026-12-21T07:03:02.179Z"
     },
     {
       "id": "event:202857",
@@ -114,11 +114,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 30.6,
+      "probability": 30.1,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 78103080,
-      "volume24hr": 190210,
-      "liquidity": 3576074,
+      "volume": 78134359,
+      "volume24hr": 168280,
+      "liquidity": 3386137,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -132,7 +132,7 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 30.6,
+          "probability": 30.1,
           "tracked": false
         },
         {
@@ -156,17 +156,17 @@
         {
           "id": "1357385",
           "label": "Jacksonville Jaguars",
-          "probability": 7.3,
+          "probability": 7.2,
           "tracked": false
         },
         {
           "id": "1357399",
           "label": "Seattle Seahawks",
-          "probability": 5.8,
+          "probability": 6.1,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-21T00:44:07.817Z"
+      "fetchedAt": "2026-12-21T07:03:01.768Z"
     },
     {
       "id": "event:478277",
@@ -177,9 +177,9 @@
       "addedDate": "2026-08-29",
       "probability": 25.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 50911321,
-      "volume24hr": 496533,
-      "liquidity": 11256884,
+      "volume": 50943745,
+      "volume24hr": 438091,
+      "liquidity": 11213454,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -205,7 +205,7 @@
         {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
-          "probability": 8.8,
+          "probability": 9,
           "tracked": false
         },
         {
@@ -227,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-21T00:44:07.956Z"
+      "fetchedAt": "2026-12-21T07:03:01.771Z"
     },
     {
       "id": "event:315364",
@@ -238,9 +238,9 @@
       "addedDate": "2026-08-29",
       "probability": 83.2,
       "leaderLabel": "Brock Purdy",
-      "volume": 1909157,
-      "volume24hr": 4506,
-      "liquidity": 503693,
+      "volume": 1914528,
+      "volume24hr": 9281,
+      "liquidity": 540859,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -249,7 +249,7 @@
       "url": "https://polymarket.com/event/pro-football-2026-mvp-winner",
       "oneWeekPriceChange": null,
       "isMultiOutcome": true,
-      "outcomeCount": 4,
+      "outcomeCount": 5,
       "outcomes": [
         {
           "id": "1747735",
@@ -260,13 +260,19 @@
         {
           "id": "1747716",
           "label": "Josh Allen",
-          "probability": 7.1,
+          "probability": 7,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 4.7,
+          "probability": 4.4,
+          "tracked": false
+        },
+        {
+          "id": "1747723",
+          "label": "Jahmyr Gibbs",
+          "probability": 2.7,
           "tracked": false
         },
         {
@@ -276,7 +282,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-21T00:44:07.821Z"
+      "fetchedAt": "2026-12-21T07:03:01.770Z"
     }
   ]
 }
