@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:58:11.585Z",
+  "updatedAt": "2026-12-21T23:30:38.826Z",
   "source": "polymarket",
   "errors": [
     {
@@ -61,9 +61,9 @@
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
       "probability": 0.9,
-      "volume": 17608534,
-      "volume24hr": 6034,
-      "liquidity": 410119,
+      "volume": 17609733,
+      "volume24hr": 5253,
+      "liquidity": 424525,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
@@ -105,7 +105,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-21T16:58:11.770Z"
+      "fetchedAt": "2026-12-21T23:30:39.125Z"
     },
     {
       "id": "event:202857",
@@ -114,11 +114,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 30.7,
+      "probability": 30.6,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 78159741,
-      "volume24hr": 169981,
-      "liquidity": 3094058,
+      "volume": 78204672,
+      "volume24hr": 103394,
+      "liquidity": 3661067,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -132,7 +132,7 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 30.7,
+          "probability": 30.6,
           "tracked": false
         },
         {
@@ -144,7 +144,7 @@
         {
           "id": "1357386",
           "label": "Kansas City Chiefs",
-          "probability": 9.2,
+          "probability": 8.3,
           "tracked": false
         },
         {
@@ -156,17 +156,17 @@
         {
           "id": "1357385",
           "label": "Jacksonville Jaguars",
-          "probability": 7.2,
+          "probability": 7.5,
           "tracked": false
         },
         {
           "id": "1357399",
           "label": "Seattle Seahawks",
-          "probability": 6,
+          "probability": 5.5,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-21T16:58:11.658Z"
+      "fetchedAt": "2026-12-21T23:30:38.940Z"
     },
     {
       "id": "event:478277",
@@ -177,9 +177,9 @@
       "addedDate": "2026-08-29",
       "probability": 25.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 50967383,
-      "volume24hr": 111519,
-      "liquidity": 11095721,
+      "volume": 50977604,
+      "volume24hr": 82329,
+      "liquidity": 11209030,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -205,7 +205,7 @@
         {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
-          "probability": 8.8,
+          "probability": 8.7,
           "tracked": false
         },
         {
@@ -227,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-21T16:58:11.660Z"
+      "fetchedAt": "2026-12-21T23:30:38.943Z"
     },
     {
       "id": "event:315364",
@@ -236,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 83.1,
+      "probability": 83.4,
       "leaderLabel": "Brock Purdy",
-      "volume": 1923876,
-      "volume24hr": 18420,
-      "liquidity": 512488,
+      "volume": 1927043,
+      "volume24hr": 18179,
+      "liquidity": 539795,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -254,25 +254,25 @@
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 83.1,
+          "probability": 83.4,
           "tracked": false
         },
         {
           "id": "1747716",
           "label": "Josh Allen",
-          "probability": 7.3,
+          "probability": 7.4,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 3.4,
+          "probability": 3,
           "tracked": false
         },
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 2,
+          "probability": 1.9,
           "tracked": false
         },
         {
@@ -282,7 +282,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-21T16:58:11.668Z"
+      "fetchedAt": "2026-12-21T23:30:38.942Z"
     }
   ]
 }
