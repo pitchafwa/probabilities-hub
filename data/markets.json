@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:03:46.044Z",
+  "updatedAt": "2026-12-22T23:53:25.117Z",
   "source": "polymarket",
   "errors": [
     {
@@ -60,19 +60,19 @@
       "addedDate": "2026-08-30",
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
-      "probability": 0.7,
-      "volume": 17617278,
-      "volume24hr": 8614,
-      "liquidity": 437542,
+      "probability": 1.2,
+      "volume": 17649403,
+      "volume24hr": 39670,
+      "liquidity": 400827,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": -0.001,
+      "oneWeekPriceChange": 0.0045,
       "isMultiOutcome": true,
-      "outcomeCount": 17,
+      "outcomeCount": 18,
       "outcomes": [
         {
           "id": "559661",
@@ -103,9 +103,16 @@
           "label": "Kamala Harris",
           "probability": 5.6,
           "tracked": false
+        },
+        {
+          "id": "559653",
+          "label": "Alexandria Ocasio-Cortez",
+          "probability": 1.2,
+          "outside": true,
+          "tracked": true
         }
       ],
-      "fetchedAt": "2026-12-22T19:03:46.420Z"
+      "fetchedAt": "2026-12-22T23:53:25.431Z"
     },
     {
       "id": "event:202857",
@@ -114,11 +121,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 30.5,
+      "probability": 30.4,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 78269816,
-      "volume24hr": 88746,
-      "liquidity": 2903065,
+      "volume": 78289551,
+      "volume24hr": 83869,
+      "liquidity": 2955644,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -132,7 +139,7 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 30.5,
+          "probability": 30.4,
           "tracked": false
         },
         {
@@ -156,17 +163,17 @@
         {
           "id": "1357386",
           "label": "Kansas City Chiefs",
-          "probability": 6.5,
+          "probability": 6.6,
           "tracked": false
         },
         {
           "id": "1357380",
           "label": "Denver Broncos",
-          "probability": 5.3,
+          "probability": 5.4,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-22T19:03:46.211Z"
+      "fetchedAt": "2026-12-22T23:53:25.256Z"
     },
     {
       "id": "event:478277",
@@ -177,9 +184,9 @@
       "addedDate": "2026-08-29",
       "probability": 26.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 51253790,
-      "volume24hr": 284859,
-      "liquidity": 10833939,
+      "volume": 51255958,
+      "volume24hr": 278354,
+      "liquidity": 10859038,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -188,7 +195,7 @@
       "url": "https://polymarket.com/event/nba-2027-champion",
       "oneWeekPriceChange": null,
       "isMultiOutcome": true,
-      "outcomeCount": 19,
+      "outcomeCount": 18,
       "outcomes": [
         {
           "id": "2243324",
@@ -211,7 +218,7 @@
         {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
-          "probability": 8.2,
+          "probability": 8.3,
           "tracked": false
         },
         {
@@ -227,7 +234,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-22T19:03:46.179Z"
+      "fetchedAt": "2026-12-22T23:53:25.260Z"
     },
     {
       "id": "event:315364",
@@ -238,9 +245,9 @@
       "addedDate": "2026-08-29",
       "probability": 84.3,
       "leaderLabel": "Brock Purdy",
-      "volume": 1928674,
-      "volume24hr": 1669,
-      "liquidity": 409514,
+      "volume": 1928724,
+      "volume24hr": 1681,
+      "liquidity": 414535,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -278,11 +285,11 @@
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 1.5,
+          "probability": 1.7,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-22T19:03:46.177Z"
+      "fetchedAt": "2026-12-22T23:53:25.258Z"
     }
   ]
 }
