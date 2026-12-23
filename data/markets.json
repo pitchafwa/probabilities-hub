@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:53:25.117Z",
+  "updatedAt": "2026-12-23T05:42:22.487Z",
   "source": "polymarket",
   "errors": [
     {
@@ -61,9 +61,9 @@
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
       "probability": 1.2,
-      "volume": 17649403,
-      "volume24hr": 39670,
-      "liquidity": 400827,
+      "volume": 17650693,
+      "volume24hr": 38990,
+      "liquidity": 407465,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
@@ -112,7 +112,7 @@
           "tracked": true
         }
       ],
-      "fetchedAt": "2026-12-22T23:53:25.431Z"
+      "fetchedAt": "2026-12-23T05:42:22.764Z"
     },
     {
       "id": "event:202857",
@@ -123,9 +123,9 @@
       "addedDate": "2026-08-29",
       "probability": 30.4,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 78289551,
-      "volume24hr": 83869,
-      "liquidity": 2955644,
+      "volume": 78308397,
+      "volume24hr": 66307,
+      "liquidity": 3096289,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -134,7 +134,7 @@
       "url": "https://polymarket.com/event/pro-football-2027-champion-20260729185915366",
       "oneWeekPriceChange": null,
       "isMultiOutcome": true,
-      "outcomeCount": 14,
+      "outcomeCount": 15,
       "outcomes": [
         {
           "id": "1357398",
@@ -151,13 +151,13 @@
         {
           "id": "1357376",
           "label": "Chicago Bears",
-          "probability": 8.1,
+          "probability": 8,
           "tracked": false
         },
         {
           "id": "1357385",
           "label": "Jacksonville Jaguars",
-          "probability": 7.8,
+          "probability": 7.7,
           "tracked": false
         },
         {
@@ -173,7 +173,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-22T23:53:25.256Z"
+      "fetchedAt": "2026-12-23T05:42:22.637Z"
     },
     {
       "id": "event:478277",
@@ -184,9 +184,9 @@
       "addedDate": "2026-08-29",
       "probability": 26.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 51255958,
-      "volume24hr": 278354,
-      "liquidity": 10859038,
+      "volume": 51268603,
+      "volume24hr": 30864,
+      "liquidity": 10990346,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -218,7 +218,7 @@
         {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
-          "probability": 8.3,
+          "probability": 8.2,
           "tracked": false
         },
         {
@@ -234,7 +234,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-22T23:53:25.260Z"
+      "fetchedAt": "2026-12-23T05:42:22.628Z"
     },
     {
       "id": "event:315364",
@@ -243,11 +243,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 84.3,
+      "probability": 84.9,
       "leaderLabel": "Brock Purdy",
-      "volume": 1928724,
-      "volume24hr": 1681,
-      "liquidity": 414535,
+      "volume": 1928913,
+      "volume24hr": 764,
+      "liquidity": 422488,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -261,35 +261,35 @@
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 84.3,
+          "probability": 84.9,
           "tracked": false
         },
         {
           "id": "1747716",
           "label": "Josh Allen",
-          "probability": 7.8,
+          "probability": 7.7,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 2.9,
+          "probability": 2.3,
           "tracked": false
         },
         {
           "id": "1747723",
           "label": "Jahmyr Gibbs",
-          "probability": 2.1,
+          "probability": 2.2,
           "tracked": false
         },
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 1.7,
+          "probability": 1.5,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-22T23:53:25.258Z"
+      "fetchedAt": "2026-12-23T05:42:22.640Z"
     }
   ]
 }
