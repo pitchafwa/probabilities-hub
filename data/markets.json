@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:21:56.005Z",
+  "updatedAt": "2026-12-24T20:14:31.332Z",
   "source": "polymarket",
   "errors": [
     {
@@ -60,19 +60,19 @@
       "addedDate": "2026-08-30",
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
-      "probability": 1.1,
-      "volume": 17654999,
-      "volume24hr": 4062,
-      "liquidity": 455387,
+      "probability": 0.8,
+      "volume": 17657661,
+      "volume24hr": 6724,
+      "liquidity": 448934,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": 0.0025,
+      "oneWeekPriceChange": -0.0005,
       "isMultiOutcome": true,
-      "outcomeCount": 18,
+      "outcomeCount": 17,
       "outcomes": [
         {
           "id": "559661",
@@ -83,7 +83,7 @@
         {
           "id": "559652",
           "label": "Gavin Newsom",
-          "probability": 14.1,
+          "probability": 13.7,
           "tracked": false
         },
         {
@@ -95,24 +95,17 @@
         {
           "id": "559658",
           "label": "Kamala Harris",
-          "probability": 5.7,
+          "probability": 5.8,
           "tracked": false
         },
         {
           "id": "559655",
           "label": "Josh Shapiro",
-          "probability": 5.3,
+          "probability": 5.1,
           "tracked": false
-        },
-        {
-          "id": "559653",
-          "label": "Alexandria Ocasio-Cortez",
-          "probability": 1.1,
-          "outside": true,
-          "tracked": true
         }
       ],
-      "fetchedAt": "2026-12-24T14:21:56.289Z"
+      "fetchedAt": "2026-12-24T20:14:31.629Z"
     },
     {
       "id": "event:202857",
@@ -121,11 +114,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 31.1,
+      "probability": 31.2,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 78502685,
-      "volume24hr": 169075,
-      "liquidity": 3018567,
+      "volume": 78511342,
+      "volume24hr": 122925,
+      "liquidity": 2956963,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -139,7 +132,7 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 31.1,
+          "probability": 31.2,
           "tracked": false
         },
         {
@@ -163,7 +156,7 @@
         {
           "id": "1357386",
           "label": "Kansas City Chiefs",
-          "probability": 6.1,
+          "probability": 6.3,
           "tracked": false
         },
         {
@@ -173,7 +166,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-24T14:21:56.159Z"
+      "fetchedAt": "2026-12-24T20:14:31.499Z"
     },
     {
       "id": "event:478277",
@@ -182,11 +175,11 @@
       "question": "NBA: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 26.5,
+      "probability": 25.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 51441471,
-      "volume24hr": 140079,
-      "liquidity": 10884410,
+      "volume": 51508623,
+      "volume24hr": 197119,
+      "liquidity": 10637539,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -200,7 +193,7 @@
         {
           "id": "2243324",
           "label": "San Antonio Spurs",
-          "probability": 26.5,
+          "probability": 25.5,
           "tracked": false
         },
         {
@@ -210,21 +203,21 @@
           "tracked": false
         },
         {
-          "id": "2243320",
-          "label": "Oklahoma City Thunder",
-          "probability": 8.5,
-          "tracked": false
-        },
-        {
           "id": "2243318",
           "label": "Minnesota Timberwolves",
           "probability": 8.1,
           "tracked": false
         },
         {
+          "id": "2243320",
+          "label": "Oklahoma City Thunder",
+          "probability": 7.5,
+          "tracked": false
+        },
+        {
           "id": "2243308",
           "label": "Philadelphia 76ers",
-          "probability": 7.5,
+          "probability": 7.4,
           "tracked": false
         },
         {
@@ -234,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-24T14:21:56.163Z"
+      "fetchedAt": "2026-12-24T20:14:31.504Z"
     },
     {
       "id": "event:315364",
@@ -243,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 85.1,
+      "probability": 85.2,
       "leaderLabel": "Brock Purdy",
-      "volume": 1933860,
-      "volume24hr": 3035,
-      "liquidity": 505462,
+      "volume": 1935430,
+      "volume24hr": 2640,
+      "liquidity": 470661,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -261,13 +254,13 @@
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 85.1,
+          "probability": 85.2,
           "tracked": false
         },
         {
           "id": "1747716",
           "label": "Josh Allen",
-          "probability": 9.1,
+          "probability": 8.9,
           "tracked": false
         },
         {
@@ -277,19 +270,19 @@
           "tracked": false
         },
         {
+          "id": "1747723",
+          "label": "Jahmyr Gibbs",
+          "probability": 1.8,
+          "tracked": false
+        },
+        {
           "id": "1747717",
           "label": "Joe Burrow",
           "probability": 1.5,
           "tracked": false
-        },
-        {
-          "id": "1747723",
-          "label": "Jahmyr Gibbs",
-          "probability": 1.5,
-          "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-24T14:21:56.166Z"
+      "fetchedAt": "2026-12-24T20:14:31.502Z"
     }
   ]
 }
