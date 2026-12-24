@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-23T19:42:18.694Z",
+  "updatedAt": "2026-12-24T00:07:15.016Z",
   "byMarket": {
-    "559653": [],
+    "559653": [
+      {
+        "title": "Nigerian appeals court upholds annulment of Atiku's presidential nomination - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEExd2NueUdhTzNjMnNVdkJKOGF0UUNPTmc1blZDVkdSTDV2RTlJQ1cyVFlEOGoyMDFaLVVnbEFGb2ZmUXh5eFNTN0JsOGg4X3NGZk1DQkdFUzVOalJnNjN5c2JpeG80QXQyRGdDR0hHd0xfV2o2cFVtb3FWQnZlM1ZHREFSSDQ4d19ObkJxU1RXMkF3VUo0ZkNmUnc1OWNXVEFiSndMdXBrWlpOX19hOXNZUjZmUEs5YkNrSw?oc=5",
+        "outlet": "Reuters (Google News)",
+        "publishedAt": "2026-12-23T17:41:06.000Z"
+      }
+    ],
     "event:202857": [],
     "event:478277": [],
     "event:315364": []

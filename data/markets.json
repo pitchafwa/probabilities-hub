@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:42:18.694Z",
+  "updatedAt": "2026-12-24T00:07:15.016Z",
   "source": "polymarket",
   "errors": [
     {
@@ -62,15 +62,15 @@
       "outcomeLabel": "Yes",
       "probability": 1.1,
       "volume": 17650937,
-      "volume24hr": 33159,
-      "liquidity": 397521,
+      "volume24hr": 449,
+      "liquidity": 385840,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
       "slug": "democratic-presidential-nominee-2028",
       "eventId": "30829",
       "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
-      "oneWeekPriceChange": null,
+      "oneWeekPriceChange": 0.0035,
       "isMultiOutcome": true,
       "outcomeCount": 18,
       "outcomes": [
@@ -95,7 +95,7 @@
         {
           "id": "559655",
           "label": "Josh Shapiro",
-          "probability": 5.9,
+          "probability": 5.7,
           "tracked": false
         },
         {
@@ -112,7 +112,7 @@
           "tracked": true
         }
       ],
-      "fetchedAt": "2026-12-23T19:42:18.983Z"
+      "fetchedAt": "2026-12-24T00:07:15.307Z"
     },
     {
       "id": "event:202857",
@@ -123,9 +123,9 @@
       "addedDate": "2026-08-29",
       "probability": 30.4,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 78387297,
-      "volume24hr": 113675,
-      "liquidity": 2973864,
+      "volume": 78438019,
+      "volume24hr": 148468,
+      "liquidity": 2949114,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -151,7 +151,7 @@
         {
           "id": "1357376",
           "label": "Chicago Bears",
-          "probability": 8.2,
+          "probability": 8.5,
           "tracked": false
         },
         {
@@ -163,7 +163,7 @@
         {
           "id": "1357386",
           "label": "Kansas City Chiefs",
-          "probability": 6.7,
+          "probability": 6.6,
           "tracked": false
         },
         {
@@ -173,7 +173,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-23T19:42:18.857Z"
+      "fetchedAt": "2026-12-24T00:07:15.151Z"
     },
     {
       "id": "event:478277",
@@ -184,9 +184,9 @@
       "addedDate": "2026-08-29",
       "probability": 26.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 51310983,
-      "volume24hr": 56335,
-      "liquidity": 10876877,
+      "volume": 51314418,
+      "volume24hr": 58450,
+      "liquidity": 10798711,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -234,7 +234,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-23T19:42:18.859Z"
+      "fetchedAt": "2026-12-24T00:07:15.162Z"
     },
     {
       "id": "event:315364",
@@ -246,8 +246,8 @@
       "probability": 85.1,
       "leaderLabel": "Brock Purdy",
       "volume": 1932789,
-      "volume24hr": 4116,
-      "liquidity": 491103,
+      "volume24hr": 4066,
+      "liquidity": 482900,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -273,23 +273,23 @@
         {
           "id": "1747723",
           "label": "Jahmyr Gibbs",
-          "probability": 2.1,
+          "probability": 2.2,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 1.8,
+          "probability": 2,
           "tracked": false
         },
         {
           "id": "1747717",
           "label": "Joe Burrow",
-          "probability": 1.5,
+          "probability": 1.2,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-23T19:42:18.838Z"
+      "fetchedAt": "2026-12-24T00:07:15.186Z"
     }
   ]
 }
