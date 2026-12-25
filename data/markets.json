@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:58:10.891Z",
+  "updatedAt": "2026-12-25T14:39:52.554Z",
   "source": "polymarket",
   "errors": [
     {
@@ -62,8 +62,8 @@
       "outcomeLabel": "Yes",
       "probability": 0.9,
       "volume": 17662171,
-      "volume24hr": 9798,
-      "liquidity": 456074,
+      "volume24hr": 7165,
+      "liquidity": 450855,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
@@ -83,7 +83,7 @@
         {
           "id": "559652",
           "label": "Gavin Newsom",
-          "probability": 13.5,
+          "probability": 13.6,
           "tracked": false
         },
         {
@@ -95,7 +95,7 @@
         {
           "id": "559658",
           "label": "Kamala Harris",
-          "probability": 5.6,
+          "probability": 5.4,
           "tracked": false
         },
         {
@@ -105,7 +105,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-25T06:58:11.143Z"
+      "fetchedAt": "2026-12-25T14:39:52.778Z"
     },
     {
       "id": "event:202857",
@@ -114,11 +114,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 31.1,
+      "probability": 30.7,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 78607504,
-      "volume24hr": 123041,
-      "liquidity": 2960371,
+      "volume": 78651234,
+      "volume24hr": 148549,
+      "liquidity": 2990787,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -132,7 +132,7 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 31.1,
+          "probability": 30.7,
           "tracked": false
         },
         {
@@ -144,7 +144,7 @@
         {
           "id": "1357376",
           "label": "Chicago Bears",
-          "probability": 8.7,
+          "probability": 9,
           "tracked": false
         },
         {
@@ -156,7 +156,7 @@
         {
           "id": "1357386",
           "label": "Kansas City Chiefs",
-          "probability": 6.1,
+          "probability": 6,
           "tracked": false
         },
         {
@@ -166,7 +166,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-25T06:58:10.978Z"
+      "fetchedAt": "2026-12-25T14:39:52.660Z"
     },
     {
       "id": "event:478277",
@@ -177,9 +177,9 @@
       "addedDate": "2026-08-29",
       "probability": 26.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 51577914,
-      "volume24hr": 161526,
-      "liquidity": 10454946,
+      "volume": 51598797,
+      "volume24hr": 156888,
+      "liquidity": 10553734,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -217,7 +217,7 @@
         {
           "id": "2243308",
           "label": "Philadelphia 76ers",
-          "probability": 7.4,
+          "probability": 7.1,
           "tracked": false
         },
         {
@@ -227,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-25T06:58:10.981Z"
+      "fetchedAt": "2026-12-25T14:39:52.666Z"
     },
     {
       "id": "event:315364",
@@ -236,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 84,
+      "probability": 84.7,
       "leaderLabel": "Brock Purdy",
-      "volume": 1937941,
-      "volume24hr": 4194,
-      "liquidity": 450946,
+      "volume": 1938844,
+      "volume24hr": 4983,
+      "liquidity": 486807,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -254,7 +254,7 @@
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 84,
+          "probability": 84.7,
           "tracked": false
         },
         {
@@ -266,13 +266,13 @@
         {
           "id": "1747723",
           "label": "Jahmyr Gibbs",
-          "probability": 2.4,
+          "probability": 2.2,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 2.1,
+          "probability": 2,
           "tracked": false
         },
         {
@@ -282,7 +282,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-25T06:58:10.980Z"
+      "fetchedAt": "2026-12-25T14:39:52.663Z"
     }
   ]
 }
