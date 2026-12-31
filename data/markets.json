@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:22:26.721Z",
+  "updatedAt": "2026-12-31T00:01:28.626Z",
   "source": "polymarket",
   "errors": [
     {
@@ -61,9 +61,9 @@
       "outcomeIndex": 0,
       "outcomeLabel": "Yes",
       "probability": 0.6,
-      "volume": 17728117,
-      "volume24hr": 25753,
-      "liquidity": 407526,
+      "volume": 17733628,
+      "volume24hr": 29124,
+      "liquidity": 414187,
       "closed": false,
       "active": true,
       "endDate": "2028-11-08T04:59:00Z",
@@ -83,29 +83,29 @@
         {
           "id": "559652",
           "label": "Gavin Newsom",
-          "probability": 10.4,
+          "probability": 9.4,
           "tracked": false
         },
         {
           "id": "559654",
           "label": "Pete Buttigieg",
-          "probability": 7.6,
+          "probability": 8.8,
           "tracked": false
         },
         {
           "id": "559658",
           "label": "Kamala Harris",
-          "probability": 5.7,
+          "probability": 5.6,
           "tracked": false
         },
         {
           "id": "559655",
           "label": "Josh Shapiro",
-          "probability": 5.3,
+          "probability": 5.2,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-30T18:22:26.976Z"
+      "fetchedAt": "2026-12-31T00:01:29.117Z"
     },
     {
       "id": "event:202857",
@@ -114,11 +114,11 @@
       "question": "Pro Football: 2027 Champion",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 28,
+      "probability": 27.7,
       "leaderLabel": "San Francisco 49ers",
-      "volume": 79391591,
-      "volume24hr": 81447,
-      "liquidity": 2833848,
+      "volume": 79433465,
+      "volume24hr": 104266,
+      "liquidity": 2972828,
       "closed": false,
       "active": true,
       "endDate": "2027-04-01T03:59:00Z",
@@ -132,19 +132,19 @@
         {
           "id": "1357398",
           "label": "San Francisco 49ers",
-          "probability": 28,
+          "probability": 27.7,
           "tracked": false
         },
         {
           "id": "1357374",
           "label": "Buffalo Bills",
-          "probability": 19.5,
+          "probability": 20.5,
           "tracked": false
         },
         {
           "id": "1357376",
           "label": "Chicago Bears",
-          "probability": 9.1,
+          "probability": 9.3,
           "tracked": false
         },
         {
@@ -154,19 +154,19 @@
           "tracked": false
         },
         {
-          "id": "1357386",
-          "label": "Kansas City Chiefs",
-          "probability": 7.5,
-          "tracked": false
-        },
-        {
           "id": "1357399",
           "label": "Seattle Seahawks",
           "probability": 7.5,
           "tracked": false
+        },
+        {
+          "id": "1357386",
+          "label": "Kansas City Chiefs",
+          "probability": 7.1,
+          "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-30T18:22:26.840Z"
+      "fetchedAt": "2026-12-31T00:01:28.757Z"
     },
     {
       "id": "event:478277",
@@ -177,9 +177,9 @@
       "addedDate": "2026-08-29",
       "probability": 26.5,
       "leaderLabel": "San Antonio Spurs",
-      "volume": 52709926,
-      "volume24hr": 576069,
-      "liquidity": 10539851,
+      "volume": 52842847,
+      "volume24hr": 585551,
+      "liquidity": 11062529,
       "closed": false,
       "active": true,
       "endDate": "2027-07-01T03:59:00Z",
@@ -205,7 +205,7 @@
         {
           "id": "2243308",
           "label": "Philadelphia 76ers",
-          "probability": 7.9,
+          "probability": 7.7,
           "tracked": false
         },
         {
@@ -227,7 +227,7 @@
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-30T18:22:26.852Z"
+      "fetchedAt": "2026-12-31T00:01:28.760Z"
     },
     {
       "id": "event:315364",
@@ -236,11 +236,11 @@
       "question": "Pro Football: 2026 MVP Winner",
       "category": "sports",
       "addedDate": "2026-08-29",
-      "probability": 61,
+      "probability": 61.8,
       "leaderLabel": "Brock Purdy",
-      "volume": 2076009,
-      "volume24hr": 25215,
-      "liquidity": 612913,
+      "volume": 2076770,
+      "volume24hr": 13548,
+      "liquidity": 600993,
       "closed": false,
       "active": true,
       "endDate": "2027-03-01T04:59:00Z",
@@ -254,29 +254,29 @@
         {
           "id": "1747735",
           "label": "Brock Purdy",
-          "probability": 61,
+          "probability": 61.8,
           "tracked": false
         },
         {
           "id": "1747716",
           "label": "Josh Allen",
-          "probability": 21.1,
+          "probability": 21,
           "tracked": false
         },
         {
           "id": "1747734",
           "label": "Jaxson Smith-Njigba",
-          "probability": 14.3,
+          "probability": 13.7,
           "tracked": false
         },
         {
           "id": "1747723",
           "label": "Jahmyr Gibbs",
-          "probability": 2.5,
+          "probability": 2.6,
           "tracked": false
         }
       ],
-      "fetchedAt": "2026-12-30T18:22:26.850Z"
+      "fetchedAt": "2026-12-31T00:01:28.935Z"
     }
   ]
 }
